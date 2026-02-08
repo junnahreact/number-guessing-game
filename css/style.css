@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+}
+
+body{
+    height:100vh;
+    background:#f9e2e2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 400px;
+    height: 300px;
+    background: #4493c8;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 60px;
+    border-radius: 30px;
+    display: none;
+}
+
+.one{
+    display: flex;
+}
+
+body .box:nth-child(2){
+    background-color: #34b76f;
+}
+
+body .box:nth-child(3){
+    background-color: #097497;
+}
+
+body .box:nth-child(4){
+    background-color: #8e34b7;
+}
+
+body .box:nth-child(5){
+    background-color: red;
+    color: white;
+}
+
+.box h1,h2{
+    text-align: center;
+}
+
+.box input{
+    padding: 10px 20px;
+    outline: none;
+    border: 1px solid rgb(255, 255, 255);
+    background: transparent;
+    color: white;
+    width: 100%;
+}
+
+.box input::placeholder{
+    color: rgb(217, 217, 217);
+}
+
+.box button{
+    padding: 10px 0;
+    border: 0;
+    cursor: pointer;
+}
+
+.box .inputField{
+    position: relative;
+}
+
+.box .inputField .error{
+    position: absolute;
+    left: 0;
+    top: 105%;
+    color: rgb(111, 1, 1);
+    font-size: 12px;
+}
